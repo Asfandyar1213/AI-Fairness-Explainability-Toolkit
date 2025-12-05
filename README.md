@@ -87,7 +87,7 @@ The toolkit is now ready for:
 
 ---
 
-**Developed by**: [@theqasimkhan](https://github.com/theqasimkhan)
+**Phase 1 contributed by**: [@theqasimkhan](https://github.com/theqasimkhan)
 
 ## 🎯 Mission
 
@@ -276,7 +276,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📬 Contact
 
-For questions or feedback, please open an issue on our [GitHub repository](https://github.com/theqasimkhan/AI-Fairness-Explainability-Toolkit/issues).
+For questions or feedback, please open an issue on our [GitHub repository](https://github.com/theqasimkhan/AI-Fairness-Explainability-Toolkit/issues). or contact @taimoorkhaniajaznabi2@gmail.com
 
 ## 🤝 Contributors
 
