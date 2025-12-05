@@ -30,7 +30,14 @@ import warnings
 warnings.filterwarnings('ignore', category=UserWarning)
 
 # Set plot style
-plt.style.use('seaborn')
+# Set plotting style (seaborn deprecated in newer matplotlib)
+try:
+    plt.style.use('seaborn-v0_8')
+except:
+    try:
+        plt.style.use('ggplot')
+    except:
+        pass  # Use default style
 sns.set_palette('colorblind')
 
 
@@ -407,9 +414,6 @@ class ModelComparator:
         plt.tight_layout()
         
         return fig
-            significance[metric] = p_value < alpha
-            
-        return significance
     
     def create_comparison_report(self, 
                                models: Dict[str, BaseEstimator],
